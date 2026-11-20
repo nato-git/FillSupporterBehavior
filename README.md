@@ -1,5 +1,8 @@
 ## FillSupporterAddon
-
+[![Release](https://img.shields.io/github/v/release/nato-git/FillSupporterBehavior)](https://github.com/nato-git/FillSupporterBehavior)
+[![Downloads](https://img.shields.io/github/downloads/nato-git/FillSupporterBehavior/total)](https://github.com/nato-git/FillSupporterBehavior/releases/latest)
+[![License](https://img.shields.io/github/license/nato-git/FillSupporterBehavior)](https://github.com/nato-git/FillSupporterBehavior/blob/main/LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/nato-git/FillSupporterBehavior)](https://github.com/nato-git/FillSupporterBehavior/commits/main)
 ### 環境
 
 このアドオンはマインクラフト統合版で動かすことができます。
